@@ -1,0 +1,8 @@
+# 生成与编译产物
+*.c
+*.o
+*.out
+starry_night_color
+
+# 备份文件
+*~
